@@ -33,8 +33,8 @@ const footerColumns: { title: string; links: FooterLink[] }[] = [
       { to: "/datasets", label: "Browse datasets" },
       { to: "/categories", label: "Browse categories" },
       { to: "/working-with-datasets", label: "Working with datasets" },
-      { href: "/docs", label: "API reference" },
       { to: "/mcp", label: "Connect an AI client" },
+      { href: "/docs", label: "API reference" },
     ],
   },
   {
@@ -111,6 +111,9 @@ export const Layout = () => {
           <div className="hidden md:flex items-center justify-between gap-6 py-2.5 font-display text-xs text-neutral-600">
             <span>A community run portal for exploring public datasets</span>
             <div className="flex items-center gap-5">
+              <Link to="/mcp" className="font-semibold text-neutral-700 hover:text-primary-600 transition-colors">
+                MCP
+              </Link>
               <a
                 href="/docs"
                 target="_blank"
@@ -119,9 +122,6 @@ export const Layout = () => {
               >
                 API
               </a>
-              <Link to="/mcp" className="font-semibold text-neutral-700 hover:text-primary-600 transition-colors">
-                MCP
-              </Link>
               <a
                 href="https://github.com/bettergovph/open-data-portal"
                 target="_blank"
