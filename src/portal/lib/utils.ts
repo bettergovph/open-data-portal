@@ -10,6 +10,7 @@ export const formatDate = (dateString: string | undefined): string => {
   if (!dateString) return "N/A"
   const date = new Date(dateString)
   return date.toLocaleDateString("en-US", {
+    timeZone: /^\d{4}-\d{2}-\d{2}$/.test(dateString) ? "UTC" : undefined,
     year: "numeric",
     month: "short",
     day: "numeric",
