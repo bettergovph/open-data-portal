@@ -26,8 +26,8 @@ SELECT d.id,
   'Parquet export with one row per CMO and columns for metadata, Markdown content, and plain text.',
   'application/vnd.apache.parquet',
   19828900,
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/ched_cmos.parquet',
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus'
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/raw/branch/dataset-export/dataset/ched_cmos.parquet',
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/src/branch/dataset-export/dataset'
 FROM datasets d WHERE d.name = 'CHED Memorandum Orders Corpus (2000–2026)'
   AND NOT EXISTS (SELECT 1 FROM resources r WHERE r.dataset_id = d.id AND r.name = 'CHED CMO Corpus Parquet (969 CMOs)');
 
@@ -37,8 +37,8 @@ SELECT d.id,
   'Compressed archive of all 969 rich Markdown CMO documents under downloads/<year>/ paths.',
   'application/gzip',
   9313099,
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/markdown.tar.gz',
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus'
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/raw/branch/dataset-export/dataset/markdown.tar.gz',
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/src/branch/dataset-export/dataset'
 FROM datasets d WHERE d.name = 'CHED Memorandum Orders Corpus (2000–2026)'
   AND NOT EXISTS (SELECT 1 FROM resources r WHERE r.dataset_id = d.id AND r.name = 'CHED CMO Corpus Markdown archive (969 files)');
 
@@ -48,8 +48,8 @@ SELECT d.id,
   'CMO metadata index in CSV format with year, CMO number, title, category, URL, page count, and download flags.',
   'text/csv',
   289315,
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/metadata/cmo_index.csv',
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus'
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/raw/branch/dataset-export/dataset/metadata/cmo_index.csv',
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/src/branch/dataset-export/dataset'
 FROM datasets d WHERE d.name = 'CHED Memorandum Orders Corpus (2000–2026)'
   AND NOT EXISTS (SELECT 1 FROM resources r WHERE r.dataset_id = d.id AND r.name = 'CHED CMO metadata CSV');
 
@@ -59,7 +59,7 @@ SELECT d.id,
   'CMO metadata index in JSON Lines format with the same fields as the CSV.',
   'application/x-ndjson',
   443592,
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/metadata/cmo_index.jsonl',
-  'https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus'
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/raw/branch/dataset-export/dataset/metadata/cmo_index.jsonl',
+  'https://forge.kuyacarlo.dev/kuyacarlo/ched-cmo-search/src/branch/dataset-export/dataset'
 FROM datasets d WHERE d.name = 'CHED Memorandum Orders Corpus (2000–2026)'
   AND NOT EXISTS (SELECT 1 FROM resources r WHERE r.dataset_id = d.id AND r.name = 'CHED CMO metadata JSONL');
