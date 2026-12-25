@@ -397,7 +397,7 @@
             "kuyacarlo"
           ],
           "source_url": "https://github.com/kuyacarlo/ltfrb-routes-map",
-          "attribution_text": "Parsed, consolidated, geocoded, and published as a community compilation; pipeline code is MIT-licensed and the live map is at https://ltfrb.kuyacarlo.dev.",
+          "attribution_text": "Parsed, consolidated, geocoded, and published as a community compilation; pipeline code is MIT-licensed and the live map is at https://ruta.kuyacarlo.dev.",
           "license": "MIT",
           "license_url": "https://opensource.org/licenses/MIT"
         }
