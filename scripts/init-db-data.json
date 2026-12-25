@@ -14,6 +14,11 @@
       "name": "Open Source Software PH",
       "description": "A developer-led initiative to grow the community of developers building open source software across the Philippines.",
       "website": "https://ossph.org"
+    },
+    {
+      "name": "Commission on Higher Education",
+      "description": "The Commission on Higher Education is the Philippine government agency responsible for higher education policy, standards, and development.",
+      "website": "https://ched.gov.ph/"
     }
   ],
   "categories": [
@@ -345,6 +350,70 @@
           "source_url": "https://github.com/OSSPhilippines/geoph/tree/06e792bd6c241c57f8c3946b648381ae8a328846/geojson/region",
           "size": 12687564,
           "mime_type": "application/zip"
+        }
+      ]
+    },
+    {
+      "name": "CHED Memorandum Orders Corpus (2000–2026)",
+      "description": "Full-text OCR and structured Markdown corpus of 969 Commission on Higher Education (CHED) Memorandum Orders from 2000 to 2026. Includes CMO metadata, official PDF links, rich Markdown, plain text, and Parquet export. PDF binaries are not redistributed; original memoranda remain CHED publications.",
+      "tags": [
+        "ched",
+        "cmo",
+        "higher-education",
+        "memorandum-orders",
+        "philippines",
+        "legal",
+        "ocr",
+        "markdown"
+      ],
+      "publisher_name": "Commission on Higher Education",
+      "category_name": "Education",
+      "latest_version_date": "2026-12-25",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": [
+        {
+          "authors": [
+            "Commission on Higher Education (CHED)"
+          ],
+          "source_url": "https://legacy.ched.gov.ph/",
+          "attribution_text": "Original CHED Memorandum Orders are publications of the Commission on Higher Education, Republic of the Philippines. Metadata and OCR/Markdown compilation are released under CC0 1.0; source PDFs are not redistributed by this dataset.",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "resources": [
+        {
+          "name": "CHED CMO Corpus Parquet (969 CMOs)",
+          "description": "Parquet export with one row per CMO and columns for metadata, Markdown content, and plain text.",
+          "download_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/ched_cmos.parquet",
+          "source_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus",
+          "size": 19828900,
+          "mime_type": "application/vnd.apache.parquet"
+        },
+        {
+          "name": "CHED CMO Corpus Markdown archive (969 files)",
+          "description": "Compressed archive of all 969 rich Markdown CMO documents under downloads/<year>/ paths.",
+          "download_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/markdown.tar.gz",
+          "source_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus",
+          "size": 9313099,
+          "mime_type": "application/gzip"
+        },
+        {
+          "name": "CHED CMO metadata CSV",
+          "description": "CMO metadata index in CSV format with year, CMO number, title, category, URL, page count, and download flags.",
+          "download_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/metadata/cmo_index.csv",
+          "source_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus",
+          "size": 289315,
+          "mime_type": "text/csv"
+        },
+        {
+          "name": "CHED CMO metadata JSONL",
+          "description": "CMO metadata index in JSON Lines format with the same fields as the CSV.",
+          "download_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus/resolve/main/metadata/cmo_index.jsonl",
+          "source_url": "https://huggingface.co/datasets/kuyacarlodev/ched-cmo-corpus",
+          "size": 443592,
+          "mime_type": "application/x-ndjson"
         }
       ]
     }
